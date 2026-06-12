@@ -3,122 +3,294 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blackshoe Tattoo Demo</title>
+
+  <title>Blackshoe Tattoo | Las Vegas Tattoo Shop</title>
+  <meta name="description" content="Blackshoe Tattoo in Las Vegas. Home of the $500 Tattoo Marathon, custom tattoos, walk-ins, artist portfolios, and direct booking." />
+
   <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
+  <header class="site-header">
+    <a href="#home" class="logo" aria-label="Blackshoe Tattoo home">
+      <span>BLACKSHOE</span>
+      <small>TATTOO</small>
+    </a>
 
-<header>
-  <div class="logo">BLACKSHOE<br><span>TATTOO</span></div>
+    <button class="menu-toggle" aria-label="Open navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
-  <nav>
-    <a href="#artists">Artists</a>
-    <a href="#marathon">Tattoo Marathon</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact" class="btn">Book Now</a>
-  </nav>
-</header>
+    <nav class="nav-menu">
+      <a href="#artists">Artists</a>
+      <a href="#marathon">Marathon</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-button">Book Now</a>
+    </nav>
+  </header>
 
-<section class="hero">
-  <div class="hero-content">
-    <p>Las Vegas Tattoo Shop</p>
-    <h1>Home of the $500 Tattoo Marathon</h1>
-    <p class="subtext">
-      Custom tattoos, walk-ins, and all-day sessions from Blackshoe Tattoo in Las Vegas.
-    </p>
-    <div>
-      <a href="#contact" class="btn">Book Appointment</a>
-      <a href="#artists" class="btn secondary">Meet Artists</a>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">Las Vegas Tattoo Shop</p>
+        <h1>Home of the <span>$500 Tattoo Marathon</span></h1>
+        <p class="hero-text">
+          Custom tattoos, walk-ins, and all-day appointment sessions from artists with personality, precision, and serious Vegas energy.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn primary">Book Appointment</a>
+          <a href="#artists" class="btn secondary">Meet the Artists</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-info">
+      <div>
+        <h3>$500 Tattoo Marathon</h3>
+        <p>All-day tattoo sessions by appointment.</p>
+      </div>
+
+      <div>
+        <h3>Walk-ins Welcome</h3>
+        <p>First come, first served based on availability.</p>
+      </div>
+
+      <div>
+        <h3>$100 Minimum</h3>
+        <p>Hourly walk-in tattoos start at $100.</p>
+      </div>
+
+      <div>
+        <h3>Las Vegas, NV</h3>
+        <p>9151 Las Vegas Blvd S, Suite 320.</p>
+      </div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">The upgrade</p>
+        <h2>Same Blackshoe attitude. Cleaner client journey.</h2>
+      </div>
+
+      <div class="intro-grid">
+        <div class="intro-card reveal">
+          <h3>Clear Booking</h3>
+          <p>Every major section leads visitors toward calling, booking, or choosing an artist.</p>
+        </div>
+
+        <div class="intro-card reveal">
+          <h3>Mobile First</h3>
+          <p>Built for people who discover the shop on Instagram and click over from their phone.</p>
+        </div>
+
+        <div class="intro-card reveal">
+          <h3>Offer Focused</h3>
+          <p>The $500 Tattoo Marathon becomes a major selling point instead of getting buried.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="artists" class="section light-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Featured artists</p>
+        <h2>Choose your artist before you book.</h2>
+      </div>
+
+      <div class="artist-grid">
+        <article class="artist-card reveal">
+          <div class="artist-image artist-one"></div>
+          <div class="artist-content">
+            <p class="artist-role">Artist / Owner</p>
+            <h3>Bobby Vegas</h3>
+            <p>
+              Custom work, realism, fantasy-inspired designs, and bold tattoo concepts built around the client’s idea.
+            </p>
+
+            <div class="tags">
+              <span>Realism</span>
+              <span>Custom</span>
+              <span>Fantasy</span>
+            </div>
+
+            <a href="#contact">Book with Bobby →</a>
+          </div>
+        </article>
+
+        <article class="artist-card reveal">
+          <div class="artist-image artist-two"></div>
+          <div class="artist-content">
+            <p class="artist-role">Artist</p>
+            <h3>Lady Lacey</h3>
+            <p>
+              Detailed work, color, delicate designs, bold pieces, and client-focused tattoo experiences.
+            </p>
+
+            <div class="tags">
+              <span>Color</span>
+              <span>Detail</span>
+              <span>Bold</span>
+            </div>
+
+            <a href="#contact">Book with Lacey →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="marathon" class="marathon-section">
+      <div class="marathon-image reveal">
+        <div class="price-badge">
+          <span>$500</span>
+          <small>All-Day Session</small>
+        </div>
+      </div>
+
+      <div class="marathon-content reveal">
+        <p class="eyebrow">The signature offer</p>
+        <h2>$500 Tattoo Marathon</h2>
+        <p>
+          A dedicated high-converting section for Blackshoe’s strongest offer. This makes the marathon easy to understand, easy to remember, and easy to book.
+        </p>
+
+        <ul class="feature-list">
+          <li>All-day appointment session</li>
+          <li>Custom tattoo planning</li>
+          <li>Clear call-to-action</li>
+          <li>Perfect for serious collectors</li>
+        </ul>
+
+        <a href="#contact" class="btn primary">Reserve Session</a>
+      </div>
+    </section>
+
+    <section id="gallery" class="section light-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Recent work</p>
+        <h2>Gallery made for browsing.</h2>
+      </div>
+
+      <div class="gallery-filters reveal">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="black">Black & Gray</button>
+        <button data-filter="color">Color</button>
+        <button data-filter="custom">Custom</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item tattoo-one reveal" data-category="black"><span>Black & Gray</span></div>
+        <div class="gallery-item tattoo-two reveal" data-category="color"><span>Color</span></div>
+        <div class="gallery-item tattoo-three reveal" data-category="custom"><span>Custom</span></div>
+        <div class="gallery-item tattoo-four reveal" data-category="black"><span>Black & Gray</span></div>
+        <div class="gallery-item tattoo-five reveal" data-category="color"><span>Color</span></div>
+        <div class="gallery-item tattoo-six reveal" data-category="custom"><span>Custom</span></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Social proof</p>
+        <h2>Make trust obvious.</h2>
+      </div>
+
+      <div class="review-grid">
+        <article class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>“The shop had great energy, the artist listened, and the final tattoo came out better than I imagined.”</p>
+          <h4>Client Review</h4>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Easy booking, clean shop, and the team made the whole experience comfortable from start to finish.”</p>
+          <h4>Client Review</h4>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>“I came in with an idea and left with a piece that felt custom, personal, and worth every penny.”</p>
+          <h4>Client Review</h4>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="section light-section faq-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Answer questions before clients call.</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <details open>
+          <summary>How do I book the $500 Tattoo Marathon?</summary>
+          <p>Call the shop to check availability and reserve your all-day appointment session.</p>
+        </details>
+
+        <details>
+          <summary>Do you accept walk-ins?</summary>
+          <p>Yes. Walk-ins are welcome and handled first come, first served depending on artist availability.</p>
+        </details>
+
+        <details>
+          <summary>What is the shop minimum?</summary>
+          <p>The shop minimum is $100. Walk-in tattoos start at $100 per hour.</p>
+        </details>
+
+        <details>
+          <summary>Where are you located?</summary>
+          <p>Blackshoe Tattoo is located at 9151 Las Vegas Blvd S, Suite 320, Las Vegas, NV 89123.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-card reveal">
+        <p class="eyebrow">Ready to book?</p>
+        <h2>Start your next tattoo.</h2>
+        <p>
+          Call the shop, send an email, or stop by. The mobile version keeps this booking button easy to reach at all times.
+        </p>
+
+        <div class="contact-buttons">
+          <a href="tel:17029724334" class="btn primary">Call 702-972-4334</a>
+          <a href="mailto:bobbyvegas@blackshoetattoo.com" class="btn secondary">Email the Shop</a>
+        </div>
+      </div>
+
+      <div class="location-card reveal">
+        <h3>Blackshoe Tattoo</h3>
+        <p>
+          9151 Las Vegas Blvd S<br>
+          Suite 320<br>
+          Las Vegas, NV 89123
+        </p>
+
+        <p>
+          <a href="tel:17029724334">702-972-4334</a><br>
+          <a href="mailto:bobbyvegas@blackshoetattoo.com">bobbyvegas@blackshoetattoo.com</a><br>
+          <a href="mailto:blackshoetattoo@gmail.com">blackshoetattoo@gmail.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <a href="tel:17029724334" class="mobile-booking">Book Now</a>
+
+  <footer class="footer">
+    <div class="logo">
+      <span>BLACKSHOE</span>
+      <small>TATTOO</small>
     </div>
-  </div>
-</section>
 
-<section class="info">
-  <div>
-    <h3>$500 Tattoo Marathon</h3>
-    <p>All-day tattoo sessions by appointment.</p>
-  </div>
-  <div>
-    <h3>Walk-ins Welcome</h3>
-    <p>Based on artist availability.</p>
-  </div>
-  <div>
-    <h3>Las Vegas, NV</h3>
-    <p>9151 Las Vegas Blvd S, Suite 320.</p>
-  </div>
-</section>
+    <p>Demo redesign concept by CJE Digital. Built to preserve the existing brand while improving mobile experience, booking flow, and offer clarity.</p>
+  </footer>
 
-<section id="artists" class="section light">
-  <h2>Featured Artists</h2>
-
-  <div class="cards">
-    <div class="card">
-      <div class="image placeholder"></div>
-      <h3>Bobby Vegas</h3>
-      <p>Realism, custom work, fantasy-inspired pieces, and bold tattoo concepts.</p>
-      <a href="#contact">Book with Bobby →</a>
-    </div>
-
-    <div class="card">
-      <div class="image placeholder"></div>
-      <h3>Lady Lacey</h3>
-      <p>Color, detail work, delicate designs, and custom tattoo concepts.</p>
-      <a href="#contact">Book with Lacey →</a>
-    </div>
-  </div>
-</section>
-
-<section id="marathon" class="section dark split">
-  <div>
-    <h2>$500 Tattoo Marathon</h2>
-    <p>
-      A dedicated landing section for Blackshoe’s strongest offer. This makes the marathon
-      clear, easy to understand, and easy to book.
-    </p>
-    <ul>
-      <li>All-day session</li>
-      <li>Appointment required</li>
-      <li>Direct booking CTA</li>
-      <li>Built for mobile visitors</li>
-    </ul>
-    <a href="#contact" class="btn">Reserve Session</a>
-  </div>
-
-  <div class="marathon-box">
-    <span>$500</span>
-    <p>All-Day Tattoo Session</p>
-  </div>
-</section>
-
-<section id="gallery" class="section light">
-  <h2>Recent Work</h2>
-
-  <div class="gallery">
-    <div></div>
-    <div></div>
-    <div></div>
-    <div></div>
-    <div></div>
-    <div></div>
-  </div>
-</section>
-
-<section id="contact" class="section contact">
-  <h2>Book Your Tattoo</h2>
-  <p>Call the shop or visit Blackshoe Tattoo in Las Vegas.</p>
-
-  <a href="tel:17029724334" class="btn">Call 702-972-4334</a>
-
-  <p class="address">
-    9151 Las Vegas Blvd S, Suite 320<br>
-    Las Vegas, NV 89123
-  </p>
-</section>
-
-<footer>
-  <p>Blackshoe Tattoo Demo by CJE Digital</p>
-</footer>
-
-<script src="js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
